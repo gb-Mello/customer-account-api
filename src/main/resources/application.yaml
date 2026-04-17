@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: customer-account-api
+
+  datasource:
+    url: jdbc:postgresql://db:5432/transactions_db
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
